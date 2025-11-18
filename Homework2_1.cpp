@@ -8,7 +8,8 @@ int main()
     std::cin >> num;
     std::cout << "Вы ввели: " << std::endl;
     std::cout << num << std::endl; 
-
+    
+    return 0;
 
 }
 
